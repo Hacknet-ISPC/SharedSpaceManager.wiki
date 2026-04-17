@@ -1,5 +1,3 @@
-Welcome to the SharedSpaceManager wiki!
-
 Integrantes
 
 * Agustin tanno - Tanno1505
