@@ -1,0 +1,1 @@
+[Modelado BPMN de ShareSpace Manager](https://docs.google.com/document/d/1_fPEGIxNCAbW5rr2O3ZlOmA5mM2kWtZIjfceLQSz5pg/edit?tab=t.0)
