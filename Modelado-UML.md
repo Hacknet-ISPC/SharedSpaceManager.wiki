@@ -1,1 +1,1 @@
-[Modelo de Secuencia](https://docs.google.com/document/d/17oxXNasqyF9cZ4sTcEVGInQmQlHVs2F_Xc_SZBHBrZk/edit?usp=sharing)
+[Documento de Modelo de Secuencia](https://docs.google.com/document/d/17oxXNasqyF9cZ4sTcEVGInQmQlHVs2F_Xc_SZBHBrZk/edit?usp=sharing)
